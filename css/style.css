@@ -1,0 +1,69 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Georgia, serif; background: #f5f0eb; color: #2c2c2c; line-height: 1.6; }
+a { color: #8b4513; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.conteneur { width: 90%; max-width: 1000px; margin: 0 auto; }
+
+header { background: #2c2c2c; padding: 15px 0; }
+header .conteneur { display: flex; justify-content: space-between; align-items: center; }
+header h1 a { color: #f5f0eb; font-size: 1.6rem; font-weight: normal; letter-spacing: 2px; }
+header h1 span { color: #c8956c; }
+nav ul { list-style: none; display: flex; gap: 25px; }
+nav a { color: #f5f0eb; }
+nav a:hover { color: #c8956c; text-decoration: none; }
+
+main { min-height: 500px; padding: 30px 0; }
+footer { background: #2c2c2c; color: #a0a0a0; text-align: center; padding: 20px 0; margin-top: 40px; }
+
+.titre-page { font-size: 1.8rem; font-weight: normal; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 2px solid #c8956c; }
+
+.btn { display: inline-block; padding: 10px 22px; border: none; cursor: pointer; font-family: Georgia, serif; }
+.btn-principal { background: #8b4513; color: #fff; }
+.btn-principal:hover { background: #6b3410; color: #fff; text-decoration: none; }
+.btn-secondaire { background: #2c2c2c; color: #fff; }
+.btn-secondaire:hover { background: #444; color: #fff; text-decoration: none; }
+
+.banniere { background: #2c2c2c; color: #f5f0eb; padding: 50px 30px; text-align: center; margin-bottom: 40px; }
+.banniere h2 { font-size: 2rem; font-weight: normal; letter-spacing: 3px; margin-bottom: 12px; }
+.banniere p { color: #a0a0a0; margin-bottom: 25px; }
+
+.grille-produits { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 25px; }
+.carte-produit { background: #fff; border: 1px solid #ddd; padding: 20px; text-align: center; display: flex; flex-direction: column; }
+.carte-produit .btn { margin-top: auto; }
+.carte-produit img { width: 100%; height: 160px; object-fit: cover; margin-bottom: 15px; }
+.carte-produit h3 { margin-bottom: 8px; }
+.prix { color: #8b4513; font-weight: bold; margin-bottom: 15px; }
+
+.fiche-produit { display: flex; gap: 40px; flex-wrap: wrap; margin-top: 20px; }
+.image-produit { flex: 1; min-width: 250px; max-width: 400px; height: 320px; background: #e8e0d8; display: flex; align-items: center; justify-content: center; }
+.infos-produit { flex: 1; min-width: 250px; }
+.nom-produit { font-size: 1.8rem; font-weight: normal; margin-bottom: 10px; }
+.prix-produit { font-size: 1.5rem; color: #8b4513; font-weight: bold; margin-bottom: 20px; }
+.description-produit { color: #555; margin-bottom: 25px; }
+
+.table-panier { width: 100%; border-collapse: collapse; margin-bottom: 25px; }
+.table-panier th, .table-panier td { padding: 12px 15px; border-bottom: 1px solid #ddd; }
+.table-panier th { background: #2c2c2c; color: #f5f0eb; font-weight: normal; }
+.total-panier { text-align: right; font-size: 1.2rem; padding: 15px 0; border-top: 2px solid #2c2c2c; }
+.panier-vide { text-align: center; padding: 50px 0; color: #888; }
+
+.bloc-formulaire { max-width: 450px; margin: 30px auto; background: #fff; padding: 35px; border: 1px solid #ddd; }
+.bloc-formulaire h2 { font-weight: normal; margin-bottom: 25px; text-align: center; }
+.champ-form { margin-bottom: 20px; }
+.champ-form label { display: block; margin-bottom: 6px; color: #555; }
+.champ-form input { width: 100%; padding: 10px 12px; border: 1px solid #ccc; font-family: Georgia, serif; }
+.champ-form input:focus { outline: none; border-color: #8b4513; }
+.lien-form { text-align: center; margin-top: 15px; color: #777; }
+
+.alerte { padding: 12px 18px; margin-bottom: 20px; }
+.alerte-succes { background: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+.alerte-erreur { background: #f8d7da; border: 1px solid #f5c6cb; color: #721c24; }
+
+
+
+/* RECHERCHE */
+.barre-recherche { margin-bottom: 30px; }
+.barre-recherche form { display: flex; gap: 10px; }
+.barre-recherche input { flex: 1; padding: 10px 15px; border: 2px solid #ddd; font-family: Georgia, serif; font-size: .95rem; }
+.barre-recherche input:focus { outline: none; border-color: #8b4513; }
+.resultat-recherche { margin-top: 12px; color: #777; font-size: .9rem; }
